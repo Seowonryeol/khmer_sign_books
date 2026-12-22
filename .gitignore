@@ -1,0 +1,11 @@
+# Generated book outputs & caches
+output/
+output_docx/
+tmp_build/
+img_cache/
+qr_cache/
+__pycache__/
+*.pdf
+*.docx
+*.html
+*.tmp
